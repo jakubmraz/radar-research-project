@@ -1,0 +1,17 @@
+[project]
+name = "radar-research-project"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "acconeer-exptool[app]>=7.18.2",
+    "h5py>=3.16.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.3",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+    "torch>=2.15.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
